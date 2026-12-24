@@ -45,11 +45,6 @@ a{color:inherit;text-decoration:none}
 .brand svg{width:34px;height:34px;color:var(--sand)}
 .top-right{display:flex;align-items:center;gap:16px}
 .topbar a.tel{font-size:13px;opacity:.78;font-variant-numeric:tabular-nums}
-.soc{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;
-  border-radius:50%;border:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.85);
-  transition:background .2s,color .2s,border-color .2s}
-.soc:hover{background:rgba(233,213,180,.92);color:#04121C;border-color:transparent}
-.soc svg{width:17px;height:17px}
 .lang{display:flex;align-items:center;gap:2px;border:1px solid rgba(255,255,255,.22);
   border-radius:999px;padding:3px;font-size:12px;font-weight:600;letter-spacing:.06em}
 .lang button{background:none;border:0;color:rgba(255,255,255,.66);font:inherit;cursor:pointer;
@@ -212,6 +207,17 @@ footer a.line:hover{color:var(--teal)}
   .rv{opacity:1;transform:none;transition:none}
   html{scroll-behavior:auto}
 }
+
+.img-note{position:absolute;left:10px;bottom:10px;z-index:2;background:rgba(6,16,24,.74);
+  color:var(--sand);font-size:11px;font-weight:600;letter-spacing:.02em;padding:4px 9px;
+  border-radius:999px;line-height:1.5}
+.credits{margin-top:14px;font-size:12px;color:rgba(255,255,255,.45)}
+.credits summary{cursor:pointer;color:rgba(255,255,255,.7);font-weight:600}
+.credits ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.credits a{color:rgba(255,255,255,.62);text-decoration:underline;text-underline-offset:2px}
+.about-photo{margin:0 0 clamp(18px,3vw,26px);border-radius:18px;overflow:hidden;
+  box-shadow:0 18px 40px rgba(0,0,0,.35);max-width:520px}
+.about-photo img{width:100%;height:auto;display:block}
 </style>
 </head>
 <body>
@@ -228,10 +234,7 @@ footer a.line:hover{color:var(--teal)}
       <span>Cioco Aswan</span>
     </a>
     <div class="top-right">
-      <a class="tel" href="tel:+201022515619" title="WhatsApp Business">+20 102 251 5619</a>
-      <a class="soc" href="https://www.facebook.com/people/Cioco-escursioni-marsa-alam/61573684928684/" target="_blank" rel="noopener" aria-label="Facebook">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.55-1.5H16.7V4.6A21 21 0 0 0 14.3 4.5c-2.4 0-4 1.45-4 4.1v2.3H7.6V14h2.7v8Z"/></svg>
-      </a>
+      <a class="tel" href="tel:+201022515619" title="WhatsApp &amp; calls">+20 102 251 5619</a>
       <div class="lang" role="group" aria-label="Language">
         <button type="button" data-lang="en" aria-pressed="true">EN</button>
         <button type="button" data-lang="it" aria-pressed="false">IT</button>
@@ -244,7 +247,7 @@ footer a.line:hover{color:var(--teal)}
     <h1>Cioco Aswan
       <em data-en="Boat trips, desert safaris and history, from Marsa Alam" data-it="Escursioni in barca, safari nel deserto e storia, da Marsa Alam">Boat trips, desert safaris and history, from Marsa Alam</em>
     </h1>
-    <p class="lede" data-en="Dolphins and turtles over the reef, sunset in the desert, Luxor and Aswan in two days. Prices up front where they are fixed, a straight answer where they depend on the day — booking on WhatsApp in a minute." data-it="Delfini e tartarughe sulla barriera, tramonto nel deserto, Luxor e Assuan in due giorni. Prezzi chiari dove sono fissi, una risposta onesta dove dipendono dal giorno &mdash; prenotazione su WhatsApp in un minuto.">Dolphins and turtles over the reef, sunset in the desert, Luxor and Aswan in two days. Prices up front, booking on WhatsApp in a minute.</p>
+    <p class="lede" data-en="Dolphins and turtles over the reef, sunset in the desert, Luxor and Aswan in two days. Prices up front, booking on WhatsApp in a minute." data-it="Delfini e tartarughe sulla barriera, tramonto nel deserto, Luxor e Assuan in due giorni. Prezzi chiari fin dall&rsquo;inizio, prenotazione su WhatsApp in un minuto.">Dolphins and turtles over the reef, sunset in the desert, Luxor and Aswan in two days. Prices up front, booking on WhatsApp in a minute.</p>
     <div class="cta">
       <a class="btn btn-wa-solid" href="https://wa.me/201022515619?text=Hello%20Cioco%20Aswan%2C%20I%20would%20like%20to%20know%20which%20trips%20are%20available%20from%20Marsa%20Alam." target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.1-.2 0-.4.1-.5l.4-.5.2-.4v-.4l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3A2.9 2.9 0 0 0 7 9.5a5 5 0 0 0 1.1 2.7 11.4 11.4 0 0 0 4.4 3.9c1.6.6 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2Z"/></svg>
@@ -284,7 +287,9 @@ footer a.line:hover{color:var(--teal)}
 
     <div class="grid">
       <article class="card" data-cat="history">
-        <div class="card-media ph ph-history" aria-hidden="true"><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M0 58c14-10 26-10 40 0s26 10 40 0 26-10 40 0"/><path d="M0 46c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".55"/><path d="M0 68c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".35"/></svg></div>
+        <div class="card-media">
+          <img src="img/luxor.webp" alt="Karnak temple, Luxor" width="1200" height="750" loading="lazy" decoding="async">
+        </div>
         <div class="card-body">
           <span class="cat" data-en="History &amp; culture" data-it="Storia e cultura">History &amp; culture</span>
           <h3 data-en="Luxor in a day" data-it="Luxor in un giorno">Luxor in a day</h3>
@@ -299,7 +304,9 @@ footer a.line:hover{color:var(--teal)}
         </div>
       </article>
       <article class="card" data-cat="history">
-        <div class="card-media ph ph-history" aria-hidden="true"><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M0 58c14-10 26-10 40 0s26 10 40 0 26-10 40 0"/><path d="M0 46c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".55"/><path d="M0 68c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".35"/></svg></div>
+        <div class="card-media">
+          <img src="img/cairo.webp" alt="The Sphinx and the pyramid of Khafre, Giza" width="1200" height="750" loading="lazy" decoding="async">
+        </div>
         <div class="card-body">
           <span class="cat" data-en="History &amp; culture" data-it="Storia e cultura">History &amp; culture</span>
           <h3 data-en="Cairo &amp; Giza in a day" data-it="Il Cairo e Giza in un giorno">Cairo &amp; Giza in a day</h3>
@@ -314,7 +321,9 @@ footer a.line:hover{color:var(--teal)}
         </div>
       </article>
       <article class="card" data-cat="history">
-        <div class="card-media ph ph-history" aria-hidden="true"><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M0 58c14-10 26-10 40 0s26 10 40 0 26-10 40 0"/><path d="M0 46c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".55"/><path d="M0 68c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".35"/></svg></div>
+        <div class="card-media">
+          <img src="img/abysimbel.webp" alt="Abu Simbel temples" width="1200" height="750" loading="lazy" decoding="async">
+        </div>
         <div class="card-body">
           <span class="cat" data-en="History &amp; culture" data-it="Storia e cultura">History &amp; culture</span>
           <h3 data-en="Aswan &amp; Abu Simbel" data-it="Assuan e Abu Simbel">Aswan &amp; Abu Simbel</h3>
@@ -329,11 +338,14 @@ footer a.line:hover{color:var(--teal)}
         </div>
       </article>
       <article class="card" data-cat="sea">
-        <div class="card-media ph ph-sea" aria-hidden="true"><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M0 58c14-10 26-10 40 0s26 10 40 0 26-10 40 0"/><path d="M0 46c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".55"/><path d="M0 68c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".35"/></svg></div>
+        <div class="card-media">
+          <img src="img/samadai.webp" alt="Spinner dolphin in the Red Sea" width="1200" height="750" loading="lazy" decoding="async">
+          <span class="img-note" data-en="Illustrative image" data-it="Immagine illustrativa">Illustrative image</span>
+        </div>
         <div class="card-body">
           <span class="cat" data-en="Sea &amp; snorkelling" data-it="Mare e snorkeling">Sea &amp; snorkelling</span>
           <h3 data-en="Dolphin House Samadai" data-it="Dolphin House Samadai">Dolphin House Samadai</h3>
-          <p class="sub" data-en="Swim with wild dolphins" data-it="Nuota con i delfini">Swim with wild dolphins</p>
+          <p class="sub" data-en="Swim with wild dolphins" data-it="Nuotare con i delfini">Swim with wild dolphins</p>
           <p class="meta" data-en="Daily · 40–45 min boat ride from the port" data-it="Ogni giorno · 40–45 min di barca dal porto">Daily · 40–45 min boat ride from the port</p>
           <p class="desc" data-en="Snorkelling inside the Samadai dolphin reserve, wild dolphin watching, lunch on board, snorkelling gear and reserve fees." data-it="Snorkeling nella riserva dei delfini di Samadai, avvistamento dei delfini selvatici, pranzo a bordo, attrezzatura e tassa d&rsquo;ingresso alla riserva.">Snorkelling inside the Samadai dolphin reserve, wild dolphin watching, lunch on board, snorkelling gear and reserve fees.</p>
           <div class="card-foot">
@@ -344,7 +356,9 @@ footer a.line:hover{color:var(--teal)}
         </div>
       </article>
       <article class="card" data-cat="sea">
-        <div class="card-media ph ph-sea" aria-hidden="true"><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M0 58c14-10 26-10 40 0s26 10 40 0 26-10 40 0"/><path d="M0 46c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".55"/><path d="M0 68c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".35"/></svg></div>
+        <div class="card-media">
+          <img src="img/wadigemal.webp" alt="Wadi El Gemal national park" width="1200" height="750" loading="lazy" decoding="async">
+        </div>
         <div class="card-body">
           <span class="cat" data-en="Sea &amp; snorkelling" data-it="Mare e snorkeling">Sea &amp; snorkelling</span>
           <h3 data-en="Wadi El Gemal" data-it="Wadi El Gemal">Wadi El Gemal</h3>
@@ -359,7 +373,10 @@ footer a.line:hover{color:var(--teal)}
         </div>
       </article>
       <article class="card" data-cat="sea">
-        <div class="card-media ph ph-sea" aria-hidden="true"><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M0 58c14-10 26-10 40 0s26 10 40 0 26-10 40 0"/><path d="M0 46c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".55"/><path d="M0 68c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".35"/></svg></div>
+        <div class="card-media">
+          <img src="img/sataya.webp" alt="A pod of spinner dolphins" width="1200" height="750" loading="lazy" decoding="async">
+          <span class="img-note" data-en="Illustrative image" data-it="Immagine illustrativa">Illustrative image</span>
+        </div>
         <div class="card-body">
           <span class="cat" data-en="Sea &amp; snorkelling" data-it="Mare e snorkeling">Sea &amp; snorkelling</span>
           <h3 data-en="Sataya — Dolphin House" data-it="Sataya — Dolphin House">Sataya — Dolphin House</h3>
@@ -374,11 +391,14 @@ footer a.line:hover{color:var(--teal)}
         </div>
       </article>
       <article class="card" data-cat="sea">
-        <div class="card-media ph ph-sea" aria-hidden="true"><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M0 58c14-10 26-10 40 0s26 10 40 0 26-10 40 0"/><path d="M0 46c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".55"/><path d="M0 68c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".35"/></svg></div>
+        <div class="card-media">
+          <img src="img/mubarak.webp" alt="Dugong near Marsa Alam" width="1200" height="750" loading="lazy" decoding="async">
+          <span class="img-note" data-en="Illustrative image" data-it="Immagine illustrativa">Illustrative image</span>
+        </div>
         <div class="card-body">
           <span class="cat" data-en="Sea &amp; snorkelling" data-it="Mare e snorkeling">Sea &amp; snorkelling</span>
           <h3 data-en="Marsa Mubarak — turtles &amp; dugong" data-it="Marsa Mubarak — tartarughe e dugongo">Marsa Mubarak — turtles &amp; dugong</h3>
-          <p class="sub" data-en="Two guided stops over the reef" data-it="Due soste guidate sulla barriera">The classic Marsa Alam snorkelling trip</p>
+          <p class="sub" data-en="The classic Marsa Alam snorkelling trip" data-it="Lo snorkeling classico di Marsa Alam">The classic Marsa Alam snorkelling trip</p>
           <p class="meta" data-en="Daily · about 40 min from Port Ghalib" data-it="Ogni giorno · circa 40 min da Port Ghalib">Daily · about 40 min from Port Ghalib</p>
           <p class="desc" data-en="Two guided snorkelling stops over the reef with sea turtles and the dugong, gear, lunch and reserve fees." data-it="Due soste guidate sulla barriera con tartarughe marine e dugongo, attrezzatura, pranzo e tassa d&rsquo;ingresso alla riserva.">Two guided snorkelling stops over the reef with sea turtles and the dugong, gear, lunch and reserve fees.</p>
           <div class="card-foot">
@@ -389,11 +409,13 @@ footer a.line:hover{color:var(--teal)}
         </div>
       </article>
       <article class="card" data-cat="sea">
-        <div class="card-media ph ph-sea" aria-hidden="true"><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M0 58c14-10 26-10 40 0s26 10 40 0 26-10 40 0"/><path d="M0 46c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".55"/><path d="M0 68c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".35"/></svg></div>
+        <div class="card-media">
+          <img src="img/hamata.webp" alt="Hamata islands and reefs" width="1200" height="750" loading="lazy" decoding="async">
+        </div>
         <div class="card-body">
           <span class="cat" data-en="Sea &amp; snorkelling" data-it="Mare e snorkeling">Sea &amp; snorkelling</span>
           <h3 data-en="Hamata Islands — Sial Island" data-it="Isole Hamata — Isola Sial">Hamata Islands — Sial Island</h3>
-          <p class="sub" data-en="Turquoise lagoons, white sand" data-it="Lagune turchesi, sabbia bianca">The clearest water on the Red Sea</p>
+          <p class="sub" data-en="The clearest water on the Red Sea" data-it="L'acqua più limpida del Mar Rosso">The clearest water on the Red Sea</p>
           <p class="meta" data-en="Sun, Tue &amp; Thu" data-it="Dom, Mar &amp; Gio">Sun, Tue &amp; Thu</p>
           <p class="desc" data-en="Two guided snorkelling stops in turquoise lagoons, free time on Sial Island, lunch, reserve fees and guide." data-it="Due soste di snorkeling guidato in lagune turchesi, tempo libero sull'isola Sial, pranzo, tassa d&rsquo;ingresso alla riserva e guida.">Two guided snorkelling stops in turquoise lagoons, free time on Sial Island, lunch, reserve fees and guide.</p>
           <div class="card-foot">
@@ -404,7 +426,9 @@ footer a.line:hover{color:var(--teal)}
         </div>
       </article>
       <article class="card" data-cat="beach">
-        <div class="card-media ph ph-beach" aria-hidden="true"><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M0 58c14-10 26-10 40 0s26 10 40 0 26-10 40 0"/><path d="M0 46c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".55"/><path d="M0 68c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".35"/></svg></div>
+        <div class="card-media">
+          <img src="img/luli.webp" alt="Sharm El Luli beach, Ras Hankourab" width="1200" height="750" loading="lazy" decoding="async">
+        </div>
         <div class="card-body">
           <span class="cat" data-en="Beaches" data-it="Spiagge">Beaches</span>
           <h3 data-en="Sharm El Luli — Ras Hankourab" data-it="Sharm El Luli — Ras Hankourab">Sharm El Luli — Ras Hankourab</h3>
@@ -419,7 +443,10 @@ footer a.line:hover{color:var(--teal)}
         </div>
       </article>
       <article class="card" data-cat="beach">
-        <div class="card-media ph ph-beach" aria-hidden="true"><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M0 58c14-10 26-10 40 0s26 10 40 0 26-10 40 0"/><path d="M0 46c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".55"/><path d="M0 68c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".35"/></svg></div>
+        <div class="card-media">
+          <img src="img/dabbab.webp" alt="Green sea turtle near Marsa Alam" width="1200" height="750" loading="lazy" decoding="async">
+          <span class="img-note" data-en="Illustrative image" data-it="Immagine illustrativa">Illustrative image</span>
+        </div>
         <div class="card-body">
           <span class="cat" data-en="Beaches" data-it="Spiagge">Beaches</span>
           <h3 data-en="Abu Dabbab — turtle bay" data-it="Abu Dabbab — baia delle tartarughe">Abu Dabbab — turtle bay</h3>
@@ -449,7 +476,10 @@ footer a.line:hover{color:var(--teal)}
         </div>
       </article>
       <article class="card" data-cat="desert">
-        <div class="card-media ph ph-desert" aria-hidden="true"><svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M0 58c14-10 26-10 40 0s26 10 40 0 26-10 40 0"/><path d="M0 46c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".55"/><path d="M0 68c14-10 26-10 40 0s26 10 40 0 26-10 40 0" opacity=".35"/></svg></div>
+        <div class="card-media">
+          <img src="img/quad.webp" alt="Quad safari in the desert" width="1200" height="750" loading="lazy" decoding="async">
+          <span class="img-note" data-en="Illustrative image" data-it="Immagine illustrativa">Illustrative image</span>
+        </div>
         <div class="card-body">
           <span class="cat" data-en="Desert safari" data-it="Safari nel deserto">Desert safari</span>
           <h3 data-en="Sunset quad" data-it="Quad al tramonto">Sunset quad</h3>
@@ -470,7 +500,7 @@ footer a.line:hover{color:var(--teal)}
           <h3 data-en="Two-seater buggy" data-it="Buggy due posti">Two-seater buggy</h3>
           <p class="sub" data-en="Desert drive for two" data-it="Giro nel deserto per due">Desert drive for two</p>
           <p class="meta" data-en="Daily" data-it="Ogni giorno">Daily</p>
-          <p class="desc" data-en="A two-seater buggy, helmets, a desert guide and transfers." data-it="Buggy a due posti, caschi, guida nel deserto e trasferimenti.">A two-seater buggy, helmets, a desert guide and transfers — good for a couple or a parent and child.</p>
+          <p class="desc" data-en="A two-seater buggy, helmets, a desert guide and transfers — good for a couple or a parent and child." data-it="Buggy a due posti, caschi, guida nel deserto e trasferimenti — ideale per una coppia o genitore e figlio.">A two-seater buggy, helmets, a desert guide and transfers — good for a couple or a parent and child.</p>
           <div class="card-foot">
             <div class="price">€95<span data-en="per buggy" data-it="per buggy">per buggy</span></div>
             <a class="btn-wa" href="https://wa.me/201022515619?text=Hello%20Cioco%20Aswan%2C%20I%20would%20like%20to%20book%3A%20Two-seater%20buggy%20from%20Marsa%20Alam.%20Could%20you%20send%20me%20the%20details%3F" target="_blank" rel="noopener"
@@ -499,6 +529,9 @@ footer a.line:hover{color:var(--teal)}
 <section class="about" id="about">
   <div class="wrap about-grid">
     <div>
+      <figure class="about-photo">
+        <img src="img/owner-family.webp" alt="The Cioco Aswan owner with his two children on the beach" width="1000" height="750" loading="lazy" decoding="async">
+      </figure>
       <h2 data-en="Who we are" data-it="Chi siamo">Who we are</h2>
       <p data-en="Cioco Aswan organises tours from Marsa Alam: safaris, boat trips, Luxor and more. We take care of the whole day — transfers, guide, tickets and food — from the first message to the moment you are back at your hotel." data-it="Cioco Aswan organizza escursioni da Marsa Alam: safari, gite in barca, Luxor e altro. Ci occupiamo di tutta la giornata — trasferimenti, guida, biglietti e pasti — dal primo messaggio fino al rientro in hotel.">Cioco Aswan organises tours from Marsa Alam: safaris, boat trips, Luxor and more. We take care of the whole day — transfers, guide, tickets and food — from the first message to the moment you are back at your hotel.</p>
       <p data-en="Every trip shows its duration and schedule. The final price is confirmed on WhatsApp before you book, according to the number of people and the date." data-it="Ogni escursione mostra durata e orari. Il prezzo finale viene confermato su WhatsApp prima della prenotazione, in base al numero di persone e alla data.">Every trip shows its duration and schedule. The final price is confirmed on WhatsApp before you book, according to the number of people and the date.</p>
@@ -518,12 +551,31 @@ footer a.line:hover{color:var(--teal)}
       <p style="margin:.5em 0 0;font-weight:300;font-size:14px" data-en="Trips from Marsa Alam, Red Sea — Egypt." data-it="Escursioni da Marsa Alam, Mar Rosso — Egitto.">Trips from Marsa Alam, Red Sea — Egypt.</p>
     </div>
     <div>
-      <a class="line" href="https://wa.me/201022515619?text=Hello%20Cioco%20Aswan%2C%20I%20would%20like%20to%20know%20which%20trips%20are%20available%20from%20Marsa%20Alam." target="_blank" rel="noopener"><span data-en="WhatsApp Business" data-it="WhatsApp Business">WhatsApp Business</span>: +20 102 251 5619</a>
-      <a class="line" href="https://wa.me/201150998638" target="_blank" rel="noopener"><span data-en="WhatsApp Personal &mdash; calls too" data-it="WhatsApp personale &mdash; anche chiamate">WhatsApp Personal &mdash; calls too</span>: +20 115 099 8638</a>
-      <a class="line" href="https://www.facebook.com/people/Cioco-escursioni-marsa-alam/61573684928684/" target="_blank" rel="noopener" data-en="Facebook: Cioco escursioni marsa alam" data-it="Facebook: Cioco escursioni marsa alam">Facebook: Cioco escursioni marsa alam</a>
+      <a class="line" href="https://wa.me/201022515619?text=Hello%20Cioco%20Aswan%2C%20I%20would%20like%20to%20know%20which%20trips%20are%20available%20from%20Marsa%20Alam." target="_blank" rel="noopener"><span data-en="WhatsApp &amp; calls" data-it="WhatsApp e chiamate">WhatsApp &amp; calls</span>: +20 102 251 5619</a>
+      <a class="line" href="tel:+201022515619"><span data-en="Call us" data-it="Chiamaci">Call us</span>: +20 102 251 5619</a>
+      <a class="line" href="https://www.facebook.com/share/1AdNzj33Y8/" target="_blank" rel="noopener" data-en="Our Facebook page" data-it="La nostra pagina Facebook">Our Facebook page</a>
     </div>
   </div>
-  <div class="wrap fine" data-en="Prices are in euros, per person unless stated otherwise, as of 21 November 2026, and are confirmed on WhatsApp before booking." data-it="I prezzi sono in euro, per persona salvo diversa indicazione, al 21 novembre 2026, e vengono confermati su WhatsApp prima della prenotazione.">Prices are in euros per person, as of 21 November 2026, and are confirmed on WhatsApp before booking.</div>
+  <div class="wrap fine" data-en="Prices are in euros per person, as of 21 November 2026, and are confirmed on WhatsApp before booking." data-it="I prezzi sono in euro per persona, al 21 novembre 2026, e vengono confermati su WhatsApp prima della prenotazione.">Prices are in euros per person, as of 21 November 2026, and are confirmed on WhatsApp before booking.</div>
+  <div class="wrap credits">
+    <details>
+      <summary data-en="Photo credits" data-it="Crediti fotografici">Photo credits</summary>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Luxor,_Egypt,_Karnak.jpg" target="_blank" rel="noopener">Luxor, Egypt, Karnak</a> &mdash; Vyacheslav Argenberg &middot; <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:The_Sphinx_and_Pyramid_of_Khafre.jpg" target="_blank" rel="noopener">The Sphinx and Pyramid of Khafre</a> &mdash; kallerna &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_03.jpg" target="_blank" rel="noopener">Templo de Ramsés II, Abu Simbel, Egipto, 2022-04-02, DD 03</a> &mdash; Diego Delso &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:A_spinner_dolphin_in_the_Red_Sea.jpg" target="_blank" rel="noopener">A spinner dolphin in the Red Sea</a> &mdash; Alexander Vasenin &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:27057-_Wadi_el_Gemal_landscape.jpg" target="_blank" rel="noopener">27057- Wadi el Gemal landscape</a> &mdash; Panegyrics of Granovetter &middot; <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:009_Pod_of_Spinner_dolphins_swimming_in_the_Indian_ocean_Photo_by_Giles_Laurent.jpg" target="_blank" rel="noopener">009 Pod of Spinner dolphins swimming in the Indian ocean Photo by Giles Laurent</a> &mdash; Giles Laurent &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg" target="_blank" rel="noopener">Dugong Marsa Alam</a> &mdash; Julien Willem &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Hamata_reefs_and_islands_Egypt_by_MindsEyePhotographyEgypt.jpg" target="_blank" rel="noopener">Hamata reefs and islands Egypt by MindsEyePhotographyEgypt</a> &mdash; SusanEgypt &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Ras_Hankorab_Beach_%22Sharm_El_Luli%22.jpg" target="_blank" rel="noopener">Ras Hankorab Beach &quot;Sharm El Luli&quot;</a> &mdash; Yoori2k17 &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Green_sea_turtle_near_Marsa_Alam.JPG" target="_blank" rel="noopener">Green sea turtle near Marsa Alam</a> &mdash; Alexander Vasenin &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Dessert_Safari.jpg" target="_blank" rel="noopener">Dessert Safari</a> &mdash; Norhan Elmaghrabi &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+      </ul>
+      <p data-en="Trip photos come from Wikimedia Commons under the licences shown. Images marked &quot;Illustrative image&quot; show the Red Sea and its wildlife, not that exact site." data-it="Le foto delle escursioni provengono da Wikimedia Commons con le licenze indicate. Le immagini contrassegnate &quot;Immagine illustrativa&quot; mostrano il Mar Rosso e la sua fauna, non quel sito esatto.">Trip photos come from Wikimedia Commons under the licences shown. Images marked "Illustrative image" show the Red Sea and its wildlife, not that exact site.</p>
+    </details>
+  </div>
 </footer>
 
 <a class="fab" href="https://wa.me/201022515619?text=Hello%20Cioco%20Aswan%2C%20I%20would%20like%20to%20know%20which%20trips%20are%20available%20from%20Marsa%20Alam." target="_blank" rel="noopener" aria-label="WhatsApp">
